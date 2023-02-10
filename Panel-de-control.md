@@ -6,7 +6,7 @@ Nota: Lo que ve en su Panel depende de su rol de usuario. Los roles de usuario c
 
 Wagtail es altamente personalizable, por lo que su Panel puede verse diferente al de esta demostración. Si tiene problemas para ubicar una sección o una función, puede preguntarle a su administrador o desarrollador web si agregaron alguna personalización.
 
-### Como llegar al Panel de control
+### Cómo llegar al Panel de control
 
 Iniciar sesión en Wagtail lo lleva automáticamente al Panel de control . Si navega fuera del panel, puede volver a él en cualquier momento haciendo clic en el logotipo de Wagtail en la sección superior izquierda de su pantalla.
 
