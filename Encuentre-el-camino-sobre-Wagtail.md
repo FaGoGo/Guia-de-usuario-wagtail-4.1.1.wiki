@@ -1,6 +1,6 @@
 ### Panel de control
 
-El Panel de control es el centro principal del sitio web de Wagtail. Desde el panel puede acceder a todo el contenido que se crea en Wagtail, así como páginas, gestor de documentos, imágenes, formularios, informes, propiedades y otras funciones de administrador de contenido.
+El Panel de control es el centro principal del sitio web de Wagtail. Desde el panel puede acceder a todo el contenido que se crea en Wagtail, así como páginas, administrador de documentos, imágenes, formularios, informes, propiedades y otras funciones de contenido.
 
 Si accede a una nueva versión de Wagtail por primera vez, su panel muestra un banner que le notifica los cambios en Wagtail. El banner tiene un enlace a la Guía del usuario, donde puede obtener más información sobre estos cambios.
 
@@ -10,11 +10,11 @@ Wagtail es altamente personalizable, por lo que su Panel puede verse diferente a
 
 ### Cómo llegar al Panel de control
 
-Iniciar sesión en Wagtail lo lleva automáticamente al Panel de control . Si navega fuera del panel, puede volver a él en cualquier momento haciendo clic en el logotipo de Wagtail en la sección superior izquierda de su pantalla.
+Iniciar sesión en Wagtail lo lleva automáticamente al Panel de control. Si navega fuera del panel, puede volver a él en cualquier momento haciendo clic en el logotipo de Wagtail en la sección superior izquierda de su pantalla.
 
 ### Barra lateral
 
-En el lado izquierdo del Panel y en todo Wagtail hay un menú llamado Barra lateral . Puede usar la barra lateral para navegar a diferentes partes de Wagtail.
+En el lado izquierdo del Panel y en todo Wagtail hay un menú llamado Barra lateral. Puede usar la barra lateral para navegar a diferentes partes de Wagtail.
 
 La barra lateral lo ayuda a acceder rápidamente a su contenido, así como a las funciones y propiedades de Wagtail. Los elementos de la barra lateral pueden variar según lo que su desarrollador o administrador decida darle acceso. Una instalación estándar de Wagtail tiene las características principales de Wagtail en la barra lateral. Estas funciones incluyen Búsqueda, Páginas, Documentos, Fragmentos, Formularios, Informes, Propiedades y Ayuda.
 
@@ -57,3 +57,19 @@ La sección _Sus páginas bloqueadas_ muestra todas las páginas que ha bloquead
 En el lado izquierdo del panel y en todo Wagtail hay un menú llamado Barra lateral. Puede usar la barra lateral para navegar a diferentes partes de Wagtail.
 
 La barra lateral lo ayuda a acceder rápidamente a su contenido, así como a las funciones y propiedades de Wagtail. Los elementos de la barra lateral pueden variar según lo que su desarrollador o administrador decida darle acceso. Una instalación estándar de Wagtail tiene las características principales de Wagtail en la barra lateral. Estas funciones incluyen Búsqueda, Páginas, Documentos, Fragmentos, Formularios, Informes, Propiedades y Ayuda.
+
+Nota: Si desea que la barra lateral ocupe menos espacio, puede hacer clic en la flecha blanca cerca de la parte superior de la barra lateral para cambiarla al modo delgado y disponer de más espacio para trabajar.
+
+### El explorador de página
+
+El explorador de página le permite ver las páginas hijas de una página y realizar acciones en ellas. En explorador de página, puede publicar y despublicar páginas. También puede mover las páginas a otras secciones, profundizar en el árbol de contenido o reordenar las páginas hijas dentro de una principal o un nuevo grupo de páginas.
+
+Puede ver el nombre de la página cómo un encabezado en la parte superior de la pantalla dentro del explorador de esta. Si la página tiene páginas hijas, puede ver una lista que muestra las páginas hijas debajo del encabezado. Hacer clic en el título de una página hija lo lleva a la pantalla de edición, desde la cual puede editar esa página.
+
+Si pasa el cursor sobre una página hija, obtendrá una flecha en el lado derecho de esa fila de página. Al hacer clic en la flecha, se muestra un nivel adicional de páginas hijas.
+
+Además, al pasar el cursor sobre una página hija, se muestra una casilla de verificación en el lado izquierdo de la fila de la página. Si selecciona una o más páginas haciendo clic en sus casillas de verificación, aparecerá una barra de acción en la parte inferior del Explorador de página. Al hacer clic en cualquiera de las opciones de la barra de acciones, accede a una página de confirmación desde la que puede confirmar la acción seleccionada.
+
+A medida que profundiza en el sitio, la ruta de navegación (la fila de páginas que comienza con el ícono de inicio) muestra la ruta que ha tomado. Al hacer clic en los títulos de las páginas en la ruta de navegación, accederá a la pantalla del Explorador de esa página.
+
+Al hacer clic en el menú desplegable ... **Acciones**, se muestra una lista de acciones para la página principal, como Mover, Copiar, Añadir página hija, Eliminar, Despublicar e Historial. Además, al hacer clic en la opción de **Ordenar menú** del menú desplegable, accederá a la página de ordenar.
