@@ -51,3 +51,9 @@ La sección también muestra la fecha en que editó las páginas por última vez
 **Tus páginas bloqueadas**
 
 La sección _Sus páginas bloqueadas_ muestra todas las páginas que ha bloqueado para que solo usted pueda editarlas. Desde esta sección, puede ver rápidamente la fecha en que bloqueó una página. Para editar una página bloqueada, haga clic en el nombre.
+
+### Barra lateral
+
+En el lado izquierdo del panel y en todo Wagtail hay un menú llamado Barra lateral. Puede usar la barra lateral para navegar a diferentes partes de Wagtail.
+
+La barra lateral lo ayuda a acceder rápidamente a su contenido, así como a las funciones y propiedades de Wagtail. Los elementos de la barra lateral pueden variar según lo que su desarrollador o administrador decida darle acceso. Una instalación estándar de Wagtail tiene las características principales de Wagtail en la barra lateral. Estas funciones incluyen Búsqueda, Páginas, Documentos, Fragmentos, Formularios, Informes, Propiedades y Ayuda.
