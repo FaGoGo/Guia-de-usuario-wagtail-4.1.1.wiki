@@ -12,6 +12,12 @@ Wagtail es altamente personalizable, por lo que su Panel puede verse diferente a
 
 Iniciar sesión en Wagtail lo lleva automáticamente al Panel de control . Si navega fuera del panel, puede volver a él en cualquier momento haciendo clic en el logotipo de Wagtail en la sección superior izquierda de su pantalla.
 
+### Barra lateral
+
+En el lado izquierdo del Panel y en todo Wagtail hay un menú llamado Barra lateral . Puede usar la barra lateral para navegar a diferentes partes de Wagtail.
+
+La barra lateral lo ayuda a acceder rápidamente a su contenido, así como a las funciones y propiedades de Wagtail. Los elementos de la barra lateral pueden variar según lo que su desarrollador o administrador decida darle acceso. Una instalación estándar de Wagtail tiene las características principales de Wagtail en la barra lateral. Estas funciones incluyen Búsqueda, Páginas, Documentos, Fragmentos, Formularios, Informes, Propiedades y Ayuda.
+
 Las siguientes son algunas de las herramientas que puede encontrar dentro del Panel:
 
 
