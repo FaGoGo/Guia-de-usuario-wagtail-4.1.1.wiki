@@ -73,3 +73,5 @@ Además, al pasar el cursor sobre una página hija, se muestra una casilla de ve
 A medida que profundiza en el sitio, la ruta de navegación (la fila de páginas que comienza con el ícono de inicio) muestra la ruta que ha tomado. Al hacer clic en los títulos de las páginas en la ruta de navegación, accederá a la pantalla del Explorador de esa página.
 
 Al hacer clic en el menú desplegable ... **Acciones**, se muestra una lista de acciones para la página principal, como Mover, Copiar, Añadir página hija, Eliminar, Despublicar e Historial. Además, al hacer clic en la opción de **Ordenar menú** del menú desplegable, accederá a la página de ordenar.
+
+Para ver la página principal en el sitio web en vivo, haga clic en **En vivo** desde el lado superior derecho del explorador de la página.
