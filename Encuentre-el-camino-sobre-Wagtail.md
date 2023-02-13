@@ -75,3 +75,15 @@ A medida que profundiza en el sitio, la ruta de navegación (la fila de páginas
 Al hacer clic en el menú desplegable ... **Acciones**, se muestra una lista de acciones para la página principal, como Mover, Copiar, Añadir página hija, Eliminar, Despublicar e Historial. Además, al hacer clic en la opción de **Ordenar menú** del menú desplegable, accederá a la página de ordenar.
 
 Para ver la página principal en el sitio web en vivo, haga clic en **En vivo** desde el lado superior derecho del explorador de la página.
+
+### Buscador Wagtail
+
+La función de búsqueda es la función superior en la barra lateral Wagtail. Puede utilizar esta función para buscar rápidamente contenido en Wagtail.
+
+### Propiedades Wagtail
+
+Haga clic en la función Propiedades en la barra lateral para acceder a las Propiedades de Wagtail. Si tiene el rol correcto, podrá agregar usuarios, agregar grupos de usuarios y realizar otras tareas administrativas.
+
+### Consiga Ayuda
+
+Para acceder a los enlaces a la documentación del usuario y las nuevas funciones de la última versión de Wagtail, haga clic en la función Ayuda de la barra lateral.
