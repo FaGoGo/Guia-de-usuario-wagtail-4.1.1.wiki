@@ -60,11 +60,15 @@ La barra lateral lo ayuda a acceder rápidamente a su contenido, así como a las
 
 Nota: Si desea que la barra lateral ocupe menos espacio, puede hacer clic en la flecha blanca cerca de la parte superior de la barra lateral para cambiarla al modo delgado y disponer de más espacio para trabajar.
 
+### Sus páginas
+
+En la barra lateral del panel se encuentra la función de **Páginas**, donde se encuentran las carpetas de páginas creadas y las páginas hijas de estas, hacer clic en el título de una página lo lleva a la pantalla de edición, desde la cual puede editar esa página y hacer clic dentro de una página principal cerca del encabezado le lleva al explorador de página.
+
 ### El explorador de página
 
 El explorador de página le permite ver las páginas hijas de una página y realizar acciones en ellas. En explorador de página, puede publicar y despublicar páginas. También puede mover las páginas a otras secciones, profundizar en el árbol de contenido o reordenar las páginas hijas dentro de una principal o un nuevo grupo de páginas.
 
-Puede ver el nombre de la página cómo un encabezado en la parte superior de la pantalla dentro del explorador de esta. Si la página tiene páginas hijas, puede ver una lista que muestra las páginas hijas debajo del encabezado. Hacer clic en el título de una página hija lo lleva a la pantalla de edición, desde la cual puede editar esa página.
+Puede ver el nombre de la página cómo un encabezado en la parte superior de la pantalla dentro del explorador de esta. Si la página tiene páginas hijas, puede ver una lista que muestra las páginas hijas debajo del encabezado. Como se menciono anteriormente al hacer clic en el título de una página hija lo lleva a la pantalla de edición, desde la cual puede editar esa página.
 
 Si pasa el cursor sobre una página hija, obtendrá una flecha en el lado derecho de esa fila de página. Al hacer clic en la flecha, se muestra un nivel adicional de páginas hijas.
 
@@ -79,6 +83,15 @@ Para ver la página principal en el sitio web en vivo, haga clic en **En vivo** 
 ### Buscador Wagtail
 
 La función de búsqueda es la función superior en la barra lateral Wagtail. Puede utilizar esta función para buscar rápidamente contenido en Wagtail.
+
+
+### Administrador de Imágenes
+
+Una función más de la barra lateral es la de **Imágenes**, aquí se visualizan las imágenes recientemente añadidas en las colecciones existentes, esta función además permite añadir imágenes en grupo e individualmente, seleccionar las imágenes y entrar a la pantalla de edición, cambiar titulo, colección y añadir punto focal y etiquetas.
+
+### Administrador de Documentos
+
+Al igual que el administrador de imágenes, esta función permite añadir documentos, editar 
 
 ### Propiedades Wagtail
 
