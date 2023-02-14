@@ -91,7 +91,7 @@ Una función más de la barra lateral es la de **Imágenes**, aquí se visualiza
 
 ### Administrador de Documentos
 
-Al igual que el administrador de imágenes, esta función permite añadir documentos, editar 
+Al igual que el administrador de imágenes, esta función permite añadir documentos, seleccionarlos editar el titulo y la colección perteneciente, 
 
 ### Propiedades Wagtail
 
