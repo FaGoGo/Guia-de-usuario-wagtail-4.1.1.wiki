@@ -87,11 +87,23 @@ La función de búsqueda es la función superior en la barra lateral Wagtail. Pu
 
 ### Administrador de Imágenes
 
-Una función más de la barra lateral es la de **Imágenes**, aquí se visualizan las imágenes recientemente añadidas en las colecciones existentes, esta función además permite añadir imágenes en grupo e individualmente, seleccionar las imágenes y entrar a la pantalla de edición, cambiar titulo, colección y añadir punto focal y etiquetas.
+Una función más de la barra lateral es **Imágenes**, aquí se visualizan las imágenes recientemente añadidas en las colecciones existentes, esta función además permite añadir imágenes en grupo o individualmente, eliminar imágenes, seleccionar las imágenes le lleva a la pantalla de edición, donde podrá cambiar el titulo, ver o cambiar la colección donde se encuentra, añadir punto focal y etiquetas.
 
 ### Administrador de Documentos
 
-Al igual que el administrador de imágenes, esta función permite añadir documentos, seleccionarlos editar el titulo y la colección perteneciente, 
+Al igual que el administrador de imágenes, esta función permite añadir documentos, eliminarlos y seleccionar el documento para editar el titulo o la colección perteneciente. 
+
+### Función Fragmentos
+
+Esta función muestra las herramientas que organizan catálogos, categorías de clasificación, configuraciones globales entre otras.
+
+### Formularios
+
+Para ver los registros o resultados de un formulario previamente creado se da clic en el nombre del formulario que se muestra en la pantalla dentro de la función Formularios, esta función permite ver una lista de formularios existentes, eliminarlos, descargarlos y añadir filtros para visualizar o descargar los resultados. 
+
+### Informes
+
+Según su tipo de rol, puede visualizar en esta función de **Informes** las páginas bloqueadas, sus flujos de trabajo, tareas del flujo de trabajo, historial del sitio y las páginas envejeciendo, estos informes pueden descargarse y añadirle filtros.
 
 ### Propiedades Wagtail
 
