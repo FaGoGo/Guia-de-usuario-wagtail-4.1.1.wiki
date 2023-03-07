@@ -2,7 +2,7 @@
 
 ## Empezando
 
-Descripción General
+[Descripción General](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Descripci%C3%B3n-general)
 
 ## Guías prácticas
 
