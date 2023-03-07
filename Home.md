@@ -1,5 +1,9 @@
 # Guía de usuario Wagtail
 
+## Empezando
+
+Descripción General
+
 ## Guías prácticas
 
 [Encuentre el camino sobre Wagtail](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Encuentre-el-camino-sobre-Wagtail)
