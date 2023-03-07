@@ -2,6 +2,8 @@
 
 Para crear una nueva página, haga clic en ... **Acciones** y seleccione la opción **Añadir página hija**. Esto crea una página hija de la sección en la que se encuentra actualmente.
 
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/acciones%20menu.png)
+
 ### Editar páginas existentes
 
 Puede acceder a la pantalla de edición de una página existente de tres maneras.
