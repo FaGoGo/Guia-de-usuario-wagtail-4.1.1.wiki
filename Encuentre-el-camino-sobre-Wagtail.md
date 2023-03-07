@@ -4,6 +4,7 @@ El Panel de control es el centro principal del sitio web de Wagtail. Desde el pa
 
 Si accede a una nueva versión de Wagtail por primera vez, su panel muestra un banner que le notifica los cambios en Wagtail. El banner tiene un enlace a la Guía del usuario, donde puede obtener más información sobre estos cambios.
 
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Panel.jpg)
 Nota: Lo que ve en su Panel depende de su rol de usuario. Los roles de usuario comunes incluyen editores, moderadores y administradores.
 
 Wagtail es altamente personalizable, por lo que su Panel puede verse diferente al de esta demostración. Si tiene problemas para ubicar una sección o una función, puede preguntarle a su administrador o desarrollador web si agregaron alguna personalización.
@@ -12,19 +13,13 @@ Wagtail es altamente personalizable, por lo que su Panel puede verse diferente a
 
 Iniciar sesión en Wagtail lo lleva automáticamente al Panel de control. Si navega fuera del panel, puede volver a él en cualquier momento haciendo clic en el logotipo de Wagtail en la sección superior izquierda de su pantalla.
 
-### Barra lateral
-
-En el lado izquierdo del Panel y en todo Wagtail hay un menú llamado Barra lateral. Puede usar la barra lateral para navegar a diferentes partes de Wagtail.
-
-La barra lateral lo ayuda a acceder rápidamente a su contenido, así como a las funciones y propiedades de Wagtail. Los elementos de la barra lateral pueden variar según lo que su desarrollador o administrador decida darle acceso. Una instalación estándar de Wagtail tiene las características principales de Wagtail en la barra lateral. Estas funciones incluyen Búsqueda, Páginas, Documentos, Fragmentos, Formularios, Informes, Propiedades y Ayuda.
-
 Las siguientes son algunas de las herramientas que puede encontrar dentro del Panel:
-
 
 ### Secciones del Panel de control
 
 Las secciones del panel de control le brindan una descripción general de los diversos estados de sus páginas de Wagtail.
 
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/flujos%20de%20trabajo.jpg)
 Las diferentes secciones dentro del panel de control son las siguientes:
 
 **Tus páginas en un flujo de trabajo**
@@ -72,11 +67,19 @@ Puede ver el nombre de la página cómo un encabezado en la parte superior de la
 
 Si pasa el cursor sobre una página hija, obtendrá una flecha en el lado derecho de esa fila de página. Al hacer clic en la flecha, se muestra un nivel adicional de páginas hijas.
 
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/explorador%20de%20p%C3%A1gina.jpg)
+
 Además, al pasar el cursor sobre una página hija, se muestra una casilla de verificación en el lado izquierdo de la fila de la página. Si selecciona una o más páginas haciendo clic en sus casillas de verificación, aparecerá una barra de acción en la parte inferior del Explorador de página. Al hacer clic en cualquiera de las opciones de la barra de acciones, accede a una página de confirmación desde la que puede confirmar la acción seleccionada.
+
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/confirmaci%C3%B3n%20de%20selecci%C3%B3n.jpg)
 
 A medida que profundiza en el sitio, la ruta de navegación (la fila de páginas que comienza con el ícono de inicio) muestra la ruta que ha tomado. Al hacer clic en los títulos de las páginas en la ruta de navegación, accederá a la pantalla del Explorador de esa página.
 
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/acciones%20url%20barra.jpg)
+
 Al hacer clic en el menú desplegable ... **Acciones**, se muestra una lista de acciones para la página principal, como Mover, Copiar, Añadir página hija, Eliminar, Despublicar e Historial. Además, al hacer clic en la opción de **Ordenar menú** del menú desplegable, accederá a la página de ordenar.
+
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/acciones%20menu.png)
 
 Para ver la página principal en el sitio web en vivo, haga clic en **En vivo** desde el lado superior derecho del explorador de la página.
 
@@ -84,18 +87,25 @@ Para ver la página principal en el sitio web en vivo, haga clic en **En vivo** 
 
 La función de búsqueda es la función superior en la barra lateral Wagtail. Puede utilizar esta función para buscar rápidamente contenido en Wagtail.
 
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/buscador.jpg)
 
 ### Administrador de Imágenes
 
 Una función más de la barra lateral es **Imágenes**, aquí se visualizan las imágenes recientemente añadidas en las colecciones existentes, esta función además permite añadir imágenes en grupo o individualmente, eliminar imágenes, seleccionar las imágenes le lleva a la pantalla de edición, donde podrá cambiar el titulo, ver o cambiar la colección donde se encuentra, añadir punto focal y etiquetas.
 
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/administrador%20de%20imagenes.jpg)
+
 ### Administrador de Documentos
 
 Al igual que el administrador de imágenes, esta función permite añadir documentos, eliminarlos y seleccionar el documento para editar el titulo o la colección perteneciente. 
 
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/administrador%20de%20docu.jpg)
+
 ### Función Fragmentos
 
 Esta función muestra las herramientas que organizan catálogos, categorías de clasificación, configuraciones globales entre otras.
+
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Fragmentos.jpg)
 
 ### Formularios
 
