@@ -9,3 +9,9 @@
 [Encuentre el camino sobre Wagtail](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Encuentre-el-camino-sobre-Wagtail)
 
 [Administrar páginas](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-p%C3%A1ginas)
+
+[Administrar imágenes](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-imagenes)
+
+[Administrar documentos](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-documentos)
+
+[Administrar fragmentos](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-fragmentos)
