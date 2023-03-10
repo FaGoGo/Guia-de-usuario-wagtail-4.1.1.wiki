@@ -57,10 +57,21 @@ A veces, no es necesario crear una nueva página desde cero. Por ejemplo, puede 
 
 Para copiar una página existente, coloque el cursor sobre una página en un _Explorador de página_, luego haga clic en **Más** y seleccione **Copiar**. Seleccionar **Copiar** del menú desplegable lo lleva a un formulario donde puede ingresar el título y el slug de la copia y también elegir su página principal. Luego obtiene la opción de publicar la copia de inmediato y una opción para marcar la copia como un alias de la página original. Una vez que haya completado el formulario, haga clic en Copiar esta página.
 
-Felicidades, acabas de copiar una página. Ahora puede encontrar su página copiada en el Explorador de página.
+Finalmente, acaba de copiar una página. Ahora puede encontrar su página copiada en el Explorador de página.
 
 ### Alias de páginas
 
 Cuando copia una página, tiene la opción de marcarla como un alias. El contenido de una página con alias siempre permanece sincronizado con el original.
 
-Esto es útil cuando desea que una página esté disponible en varios lugares.
+Esto es útil cuando desea que una página esté disponible en varios lugares. Sin embargo, ahora debe recordar actualizar esa copia cada vez que modifique la página original. Si marca una copia como un alias, Wagtail automáticamente realiza cambios en la copia cada vez que modifica y publica la página original.
+
+Crear un alias para una página existente es similar a crear una copia. Pase el cursor sobre una página en el explorador de página, haga clic en **Más** y luego seleccione **Copiar**. Si selecciona **Copiar**, accederá al formulario de la página de copia. En el formulario de copia de página, elija otra página como página principal haciendo clic en **Elegir otra página**.
+
+Luego, haga clic en la casilla de verificación **Alias** ​​y haga clic en **Copiar esta página** para completar el alias.
+
+Al finalizar habrás creado una página con alias. Ahora puede encontrar su página con alias en el explorador de página de la página principal.
+
+Si intenta editar la página con alias, recibirá una notificación de que es un alias de otra página. Para editar una página con alias, tiene dos opciones:
+
+* Edite la página original. Esta opción cambia tanto la página original como la página con alias.
+* Convierta la página con alias en una página ordinaria, que es una copia de la original. Si elige esta opción, debe realizar cambios manuales en la página con alias para que esté sincronizada con la página original.
