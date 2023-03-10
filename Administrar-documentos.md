@@ -1,0 +1,1 @@
+Puede administrar documentos como archivos PDF y algun otro formato, desde la interfaz de documentos.
