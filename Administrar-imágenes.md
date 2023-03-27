@@ -1,6 +1,6 @@
-### Agregar, editar y eliminar imágenes
+### Añadir, editar y eliminar imágenes
 
-Si desea editar, agregar o eliminar imágenes del interfaz de administración fuera de la pantalla de edición de las páginas, puede hacerlo desde la interfaz de imágenes. Para acceder a la interfaz de imágenes haga clic en **Imágenes** dentro de la barra lateral.
+Si desea editar, añadir o eliminar imágenes del interfaz de administración fuera de la pantalla de edición de las páginas, puede hacerlo desde la interfaz de imágenes. Para acceder a la interfaz de imágenes haga clic en **Imágenes** dentro de la barra lateral.
 
 ![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Administrar%20imagenes/1%20administrador%20de%20imagenes.jpg)
 
