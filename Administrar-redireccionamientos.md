@@ -22,3 +22,15 @@ Vaya a **Propiedades > Redireccionamientos** desde la barra lateral para configu
 Puede crear una nueva redirección haciendo clic en **Añadir redirección** en la parte superior derecha de la interfaz de Redirección. Luego configure **Redirigir desde** a la URL que ya no está disponible en su sitio web. Si su Wagtail es _multisitio_, configure **Desde el sitio** en el sitio web que tiene el URL no disponible.
 
 De forma predeterminada, Wagtail establece una redirección a una redirección _permanente_. Configure su redirección como temporal desmarcando la casilla de verificación **Permanente**.
+
+**Redirigir a una página** le permite redirigir a los visitantes y motores de búsqueda a una nueva página dentro de Wagtail, mientras que el campo **Redirigir cualquier URL** le permite redirigir a un dominio diferente fuera de Wagtail.
+
+### Editar y buscar redireccionamientos
+
+Edite los detalles de una redirección existente haciendo clic en la ruta URL de la redirección que desea configurar en la interfaz de redirección.
+
+![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Administrar%20redireccionamientos/2%20editar%20redireccionamientos.jpg)
+
+Busque redireccionamientos existentes ingresando su término de búsqueda en la barra de búsqueda. Los resultados se actualizan automáticamente a medida que escribe.
+
+NOTA: Tenga en cuenta que una redirección solo se inicia si no se encuentra la página. No se aplica a las páginas existentes (200), que se resuelve en su sitio.
