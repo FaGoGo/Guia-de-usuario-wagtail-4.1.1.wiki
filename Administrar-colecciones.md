@@ -8,15 +8,15 @@ Para crear una colección, haga clic en **Añadir a una colección** desde la in
 
 ![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Administrar%20colecciones/2%20a%C3%B1adir%20coleccion.jpg)
 
-### Agregar imágenes o documentos a una colección
+### Añadir imágenes o documentos a una colección
 
-Para agregar imágenes a una colección, haga clic en **Imágenes en la barra lateral** de Wagtail y seleccione una colección en el menú desplegable **Colecciones**. Luego haga clic en **Agregar una imagen** y siga las instrucciones en pantalla.
+Para añadir imágenes a una colección, haga clic en **Imágenes en la barra lateral** de Wagtail y seleccione una colección en el menú desplegable **Colecciones**. Luego haga clic en **Añadir imagen** y siga las instrucciones en pantalla.
 
 ![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Administrar%20colecciones/3%20seleccionar%20coleccion.jpg)
 
-El proceso de agregar documentos a una colección es similar al de las imágenes. Haga clic en **Documentos** en la barra lateral y seleccione una colección en el menú desplegable **Colecciones**. Luego haga clic en **Agregar un documento** y siga las instrucciones en la pantalla.
+El proceso de añadir documentos a una colección es similar al de las imágenes. Haga clic en **Documentos** en la barra lateral y seleccione una colección en el menú desplegable **Colecciones**. Luego haga clic en **Añadir documento** y siga las instrucciones en la pantalla.
 
-Es posible agregar una imagen o documento a una colección mientras los edita. Para hacer esto, haga clic en **Imágenes** o **Documentos** de la barra lateral y seleccione la imagen o el documento que desea agregar a una colección haciendo clic en él. Luego elija una colección del menú desplegable **Colección** en la pantalla de edición.
+Es posible añadir una imagen o documento a una colección mientras los edita. Para hacer esto, haga clic en **Imágenes** o **Documentos** de la barra lateral y seleccione la imagen o el documento que desea añadir a una colección haciendo clic en él. Luego elija una colección del menú desplegable **Colección** en la pantalla de edición.
 
 ![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Administrar%20colecciones/4%20coleccion%20edicion.jpg)
 
