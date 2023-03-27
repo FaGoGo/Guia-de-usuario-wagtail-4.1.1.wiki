@@ -1,8 +1,8 @@
-Puede administrar documentos como archivos PDF u otro formato desde la interfaz de documentos. Para acceder a la interfaz de Documentos, haga clic en **Documentos** en la barra lateral. Esta interfaz le permite agregar y eliminar documentos de la interfaz de administración
+Puede administrar documentos como archivos PDF u otro formato desde la interfaz de documentos. Para acceder a la interfaz de Documentos, haga clic en **Documentos** en la barra lateral. Esta interfaz le permite añadir y eliminar documentos de la interfaz de administración
 
 ![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Administrar%20documentos/1%20administrador%20de%20docu.jpg)
 
-Agregue documentos haciendo clic en **Agregar documentos** en la parte superior derecha de la interfaz de documentos. Busque documentos previamente agregados ingresando el título del documento en la barra de búsqueda. Los resultados se actualizan automáticamente a medida que escribe. También puede filtrar los resultados por Colección seleccionando una colección del menú desplegable **Colección** que se muestra en la parte superior de la interfaz de documentos.
+Agregue documentos haciendo clic en **Añadir documentos** en la parte superior derecha de la interfaz de documentos. Busque documentos previamente agregados ingresando el título del documento en la barra de búsqueda. Los resultados se actualizan automáticamente a medida que escribe. También puede filtrar los resultados por Colección seleccionando una colección del menú desplegable **Colección** que se muestra en la parte superior de la interfaz de documentos.
 
 ![](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/blob/main/Administrar%20documentos/2%20seleccion%20documentos.jpg)
 
