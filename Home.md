@@ -15,3 +15,5 @@
 [Administrar documentos](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-documentos)
 
 [Administrar fragmentos](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-fragmentos)
+
+[Administrar colecciones](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-colecciones)
