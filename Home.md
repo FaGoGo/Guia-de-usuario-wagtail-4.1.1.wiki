@@ -10,7 +10,7 @@
 
 [Administrar páginas](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-p%C3%A1ginas)
 
-[Administrar imágenes](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-imagenes)
+[Administrar imágenes](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-im%C3%A1genes)
 
 [Administrar documentos](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-documentos)
 
