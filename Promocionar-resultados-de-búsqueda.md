@@ -1,4 +1,4 @@
-# Pendiente?
+# Esta sección aun esta en desarrollo y es para fines administrativos.
 
 
 
