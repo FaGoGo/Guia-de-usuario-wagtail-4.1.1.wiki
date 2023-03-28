@@ -17,3 +17,13 @@
 [Administrar fragmentos](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-fragmentos)
 
 [Administrar colecciones](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-colecciones)
+
+[Administrar redireccionamientos](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-redireccionamientos)
+
+[Administrar usuarios y roles](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Administrar-usuarios-y-roles)
+
+[Configurar flujos de trabajo para la moderación](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Configurar-flujos-de-trabajo-para-la-moderaci%C3%B3n)
+
+[Promocionar resultados de búsqueda](https://github.com/FaGoGo/Guia-de-usuario-wagtail-4.1.1/wiki/Promocionar-resultados-de-b%C3%BAsqueda)
+
+## Conceptos
