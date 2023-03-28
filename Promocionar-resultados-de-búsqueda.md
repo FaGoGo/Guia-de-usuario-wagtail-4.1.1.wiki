@@ -1,4 +1,4 @@
-# Esta sección aun esta en desarrollo y es para fines administrativos.
+# Esta sección aún esta en desarrollo y es para fines administrativos.
 
 
 
