@@ -4,7 +4,7 @@
 
 
 
-**NOTA:** Los resultados de búsqueda promocionados son una característica opcional de Wagtail. Para obtener detalles sobre cómo habilitarlos en una instalación de Wagtail, consulte Resultados de búsqueda promocionados](https://docs.wagtail.org/en/stable/reference/contrib/searchpromotions.html#module-wagtail.contrib.search_promotions).
+**NOTA:** Los resultados de búsqueda promocionados son una característica opcional de Wagtail. Para obtener detalles sobre cómo habilitarlos en una instalación de Wagtail, consulte [Resultados de búsqueda promocionados](https://docs.wagtail.org/en/stable/reference/contrib/searchpromotions.html#module-wagtail.contrib.search_promotions).
 
 Wagtail le permite promocionar ciertos resultados de búsqueda según la palabra clave o frase ingresada por el usuario al buscar. Esto puede ser particularmente útil cuando los usuarios comúnmente se refieren a partes de su organización por un acrónimo que no es de uso oficial. También es útil si desea dirigir a los usuarios a una página cuando ingresan un determinado término relacionado con la página pero que no está incluido en el texto de la página misma.
 
