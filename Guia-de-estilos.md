@@ -27,6 +27,7 @@ En segundo orden de jerarquía, utilizar paleta de color y degradado de Dependen
 
 **Iconografía:**
 Catálogo de: https://pictogrammers.com/library/mdi/
+
 https://fonts.google.com/icons
 
 **Requerimientos de Imagenes y videos:** 
