@@ -26,9 +26,9 @@ Para sitios relacionados a proyectos de cada Dependencia, utilizar principalment
 En segundo orden de jerarquía, utilizar paleta de color y degradado de Dependencia.
 
 **Iconografía:**
-Catálogo de: https://pictogrammers.com/library/mdi/
-
-https://fonts.google.com/icons
+Catálogo de: 
+* https://pictogrammers.com/library/mdi/
+* https://fonts.google.com/icons
 
 **Requerimientos de Imagenes y videos:** 
 * Imágenes para carrusel raíz: Imagen de fondo sin texto, ni logos, mínimo 2000 px de ancho y con un alto proporcional de aproximadamente de 1000 px, peso menor a 10MB.
