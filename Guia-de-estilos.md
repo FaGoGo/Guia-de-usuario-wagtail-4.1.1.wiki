@@ -25,9 +25,17 @@ _[Referencia de la paleta de colores en la página de Quasar](https://quasar.dev
 Para sitios relacionados a proyectos de cada Dependencia, utilizar principalmente los colores mencionados anteriormente
 En segundo orden de jerarquía, utilizar paleta de color y degradado de Dependencia.
 
+**Iconografía:**
+Catálogo de: https://pictogrammers.com/library/mdi/
+https://fonts.google.com/icons
+
 **Requerimientos de Imagenes y videos:** 
 * Imágenes para carrusel raíz: Imagen de fondo sin texto, ni logos, mínimo 2000 px de ancho y con un alto proporcional de aproximadamente de 1000 px, peso menor a 10MB.
 * Logo: Aproximadamente 525 x 498 px, sin fondo, peso menor a 10 MB.
 * Logo grande: Aproximadamente 2000 x 600 px, sin fondo, peso menor a 10MB.
 * Imágenes de contenido: Imagen sin texto, ni logos, mínimo 1600 px de ancho con alto proporcional, peso menor a 10MB.
 * Videos: previamente alojado en un canal de youtube o stream.
+
+**Alineación de texto:**
+La alineación de texto esta por defecto hacía la izquierda.
+
