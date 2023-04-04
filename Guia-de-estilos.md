@@ -22,7 +22,7 @@ _Al crear cuerpos de texto:_
 _[Referencia de la paleta de colores en la página de Quasar](https://quasar.dev/style/color-palette)_
 * Dark: color primario
 * grey-4: color secundario
-Para sitios relacionados a proyectos de cada Dependencia, utilizar principalmente los colores mencionados anteriormente
+Para sitios relacionados a proyectos de cada Dependencia, utilizar principalmente los colores mencionados anteriormente.
 En segundo orden de jerarquía, utilizar paleta de color y degradado de Dependencia.
 
 **Iconografía:**
