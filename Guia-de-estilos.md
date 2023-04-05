@@ -26,7 +26,8 @@ Para sitios relacionados a proyectos de cada Dependencia, utilizar principalment
 En segundo orden de jerarquía, utilizar paleta de color y degradado de Dependencia.
 
 **Iconografía:**
-Catálogo de: 
+
+Catálogo para visualizar en: 
 * https://pictogrammers.com/library/mdi/
 * https://fonts.google.com/icons
 
