@@ -31,7 +31,7 @@ Catálogo para visualizar en:
 * https://pictogrammers.com/library/mdi/
 * https://fonts.google.com/icons
 
-**Requerimientos de Imagenes y videos:** 
+**Requerimientos de Imágenes y videos:** 
 * Imágenes para carrusel raíz: Imagen de fondo sin texto, ni logos, mínimo 2000 px de ancho y con un alto proporcional de aproximadamente de 1000 px, peso menor a 10MB.
 * Logo: Aproximadamente 525 x 498 px, sin fondo, peso menor a 10 MB.
 * Logo grande: Aproximadamente 2000 x 600 px, sin fondo, peso menor a 10MB.
@@ -39,5 +39,5 @@ Catálogo para visualizar en:
 * Videos: previamente alojado en un canal de youtube o stream.
 
 **Alineación de texto:**
-La alineación de texto esta por defecto hacía la izquierda.
+La alineación de texto está por defecto hacía la izquierda.
 
